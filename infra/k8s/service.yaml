@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: elated-mccarthy-17a6b671e0-srv
+spec:
+  selector:
+    app: elated-mccarthy-17a6b671e0
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
